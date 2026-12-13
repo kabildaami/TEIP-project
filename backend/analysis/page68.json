@@ -1,0 +1,511 @@
+{
+  "schema_version": "teip.chart_vision.test.v2",
+  "report": "Rapport_Annuel_steg_2015_fr",
+  "source_image": "Rapport_Annuel_steg_2015_fr_p068_fig001_Evolution comparee des indices de prix ht-mt et industriels (base 100 = 2000).png",
+  "source_image_path": "reports_parsed/Rapport_Annuel_steg_2015_fr/figures_filtered/charts_for_extraction/Rapport_Annuel_steg_2015_fr_p068_fig001_Evolution comparee des indices de prix ht-mt et industriels (base 100 = 2000).png",
+  "page": 68,
+  "title_from_filename": "Evolution comparee des indices de prix ht-mt et industriels (base 100 = 2000)",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T00:51:12.335224+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Evolution comparee des indices de prix ht-mt et industriels (base 100 = 2000)",
+    "figure_type": "line_chart",
+    "language": "French",
+    "description": "A line chart showing the evolution of three price indices from 2000 to 2015, starting from a base of 100 in 2000.",
+    "subject": "Comparison of HT-MT sales price indices (current and constant currency) versus industrial product sales price index.",
+    "x_axis": {
+      "label": null,
+      "unit": "Year",
+      "categories_or_range": [
+        "2000",
+        "2001",
+        "2002",
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015"
+      ],
+      "scale": "linear"
+    },
+    "y_axis": {
+      "label": null,
+      "unit": "index",
+      "range": [
+        100,
+        327.6
+      ],
+      "scale": "linear"
+    },
+    "legend": [
+      {
+        "label": "Indice du prix de vente moyen HT & MT en monnaie courante",
+        "color": "blue",
+        "description": "Current currency price index"
+      },
+      {
+        "label": "Indice du prix de vente des produits industriels",
+        "color": "green",
+        "description": "Industrial products price index"
+      },
+      {
+        "label": "Indice du prix de vente moyen HT-MT en monnaie constante",
+        "color": "red",
+        "description": "Constant currency price index"
+      }
+    ],
+    "time_period": {
+      "start": "2000",
+      "end": "2015",
+      "granularity": "yearly"
+    },
+    "units": [
+      "index"
+    ],
+    "data_points": [
+      {
+        "series": "Indice du prix de vente moyen HT & MT en monnaie courante",
+        "category_or_time": "2000",
+        "value": 100,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": "Base year"
+      },
+      {
+        "series": "Indice du prix de vente moyen HT & MT en monnaie courante",
+        "category_or_time": "2001",
+        "value": 103.4,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT & MT en monnaie courante",
+        "category_or_time": "2002",
+        "value": 106.2,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT & MT en monnaie courante",
+        "category_or_time": "2003",
+        "value": 117.4,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT & MT en monnaie courante",
+        "category_or_time": "2004",
+        "value": 127.7,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT & MT en monnaie courante",
+        "category_or_time": "2005",
+        "value": 139.2,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT & MT en monnaie courante",
+        "category_or_time": "2006",
+        "value": 146.6,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT & MT en monnaie courante",
+        "category_or_time": "2007",
+        "value": 178.7,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT & MT en monnaie courante",
+        "category_or_time": "2008",
+        "value": 194.4,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT & MT en monnaie courante",
+        "category_or_time": "2009",
+        "value": 205.0,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT & MT en monnaie courante",
+        "category_or_time": "2010",
+        "value": 213.3,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT & MT en monnaie courante",
+        "category_or_time": "2011",
+        "value": 220.2,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT & MT en monnaie courante",
+        "category_or_time": "2012",
+        "value": 253.7,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT & MT en monnaie courante",
+        "category_or_time": "2013",
+        "value": 315.3,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT & MT en monnaie courante",
+        "category_or_time": "2014",
+        "value": 327.6,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT & MT en monnaie courante",
+        "category_or_time": "2015",
+        "value": 327.6,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": "Value is repeated for 2014 and 2015 based on the final label position"
+      },
+      {
+        "series": "Indice du prix de vente des produits industriels",
+        "category_or_time": "2000",
+        "value": 100,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": "Base year"
+      },
+      {
+        "series": "Indice du prix de vente des produits industriels",
+        "category_or_time": "2001",
+        "value": 103.0,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente des produits industriels",
+        "category_or_time": "2002",
+        "value": 106.1,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente des produits industriels",
+        "category_or_time": "2003",
+        "value": 110.3,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente des produits industriels",
+        "category_or_time": "2004",
+        "value": 112.3,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente des produits industriels",
+        "category_or_time": "2005",
+        "value": 117.1,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente des produits industriels",
+        "category_or_time": "2006",
+        "value": 125.4,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente des produits industriels",
+        "category_or_time": "2007",
+        "value": 129.5,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente des produits industriels",
+        "category_or_time": "2008",
+        "value": 145.3,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente des produits industriels",
+        "category_or_time": "2009",
+        "value": 148.2,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente des produits industriels",
+        "category_or_time": "2010",
+        "value": 152.9,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente des produits industriels",
+        "category_or_time": "2011",
+        "value": 162.7,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente des produits industriels",
+        "category_or_time": "2012",
+        "value": 173.2,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente des produits industriels",
+        "category_or_time": "2013",
+        "value": 178.4,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente des produits industriels",
+        "category_or_time": "2014",
+        "value": 184.0,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente des produits industriels",
+        "category_or_time": "2015",
+        "value": 185.6,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+        "category_or_time": "2000",
+        "value": 100,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": "Base year"
+      },
+      {
+        "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+        "category_or_time": "2001",
+        "value": 100.4,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+        "category_or_time": "2002",
+        "value": 100.1,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+        "category_or_time": "2003",
+        "value": 101.3,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+        "category_or_time": "2004",
+        "value": 104.5,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+        "category_or_time": "2005",
+        "value": 109.0,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+        "category_or_time": "2006",
+        "value": 110.0,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+        "category_or_time": "2007",
+        "value": 113.2,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+        "category_or_time": "2008",
+        "value": 123.0,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+        "category_or_time": "2009",
+        "value": 131.2,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+        "category_or_time": "2010",
+        "value": 134.1,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+        "category_or_time": "2011",
+        "value": 131.1,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+        "category_or_time": "2012",
+        "value": 127.1,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+        "category_or_time": "2013",
+        "value": 142.2,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+        "category_or_time": "2014",
+        "value": 171.4,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+        "category_or_time": "2015",
+        "value": 176.5,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      }
+    ],
+    "visible_text": [
+      "Indice du prix de vente moyen HT & MT en monnaie courante",
+      "Indice du prix de vente des produits industriels",
+      "Indice du prix de vente moyen HT-MT en monnaie constante"
+    ],
+    "trends": [
+      "The current currency index (blue) shows the most aggressive growth, especially after 2011.",
+      "The industrial products index (green) shows a steady upward trend.",
+      "The constant currency index (red) remains relatively flat until 2012, then increases sharply."
+    ],
+    "key_observations": [
+      "By 2015, the current currency index reached 327.6, more than triple the base value.",
+      "The industrial index reached 185.6 in 2015.",
+      "The constant currency index reached 176.5 in 2015."
+    ],
+    "comparisons": [
+      "The gap between current currency and constant currency indices widens significantly over time, indicating the impact of inflation/currency changes.",
+      "The current currency index grew much faster than the industrial products index."
+    ],
+    "uncertainties": [],
+    "data_extraction_feasibility": "high",
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "usage": {
+    "prompt_tokens": 1065,
+    "completion_tokens": 4684,
+    "total_tokens": 5749,
+    "cost": 0.00168841,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00168841,
+      "upstream_inference_prompt_cost": 9.585e-05,
+      "upstream_inference_completions_cost": 0.00159256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 251.95,
+  "image_sha256": "a8b5c7e9afd6281c777b22e43f710ef23f66e1c06fbad645ba7ed276bc34d9f6"
+}

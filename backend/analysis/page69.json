@@ -1,0 +1,493 @@
+{
+  "schema_version": "teip.chart_vision.test.v2",
+  "report": "Rapport_Annuel_steg_2015_fr",
+  "source_image": "Rapport_Annuel_steg_2015_fr_p069_fig001_Evolution comparee des indices de prix bt et de consommation familiale (base 100 = 2000).png",
+  "source_image_path": "reports_parsed/Rapport_Annuel_steg_2015_fr/figures_filtered/charts_for_extraction/Rapport_Annuel_steg_2015_fr_p069_fig001_Evolution comparee des indices de prix bt et de consommation familiale (base 100 = 2000).png",
+  "page": 69,
+  "title_from_filename": "Evolution comparee des indices de prix bt et de consommation familiale (base 100 = 2000)",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T00:51:59.795359+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Evolution comparee des indices de prix bt et de consommation familiale (base 100 = 2000)",
+    "figure_type": "line_chart",
+    "language": "French",
+    "description": "A line chart showing three indices over time from 2000 to 2015. The base year 2000 is set to 100. There are three series: a blue line (current currency price index), a green line (family consumption price index), and a red line (constant currency price index).",
+    "subject": "Comparison of BT average selling price indices and family consumption price index",
+    "x_axis": {
+      "label": "Années",
+      "unit": "Year",
+      "categories_or_range": "2000 to 2015",
+      "scale": "Linear"
+    },
+    "y_axis": {
+      "label": null,
+      "unit": "Index (Base 100 = 2000)",
+      "range": "100 to 239.5",
+      "scale": "Linear"
+    },
+    "legend": [
+      {
+        "label": "Indice du prix de vente moyen BT en monnaie courante",
+        "color": "blue",
+        "description": "Average BT selling price index in current currency"
+      },
+      {
+        "label": "Indice général des prix à la consommation familiale",
+        "color": "green",
+        "description": "General family consumption price index"
+      },
+      {
+        "label": "Indice du prix de vente moyen BT en monnaie constante",
+        "color": "red",
+        "description": "Average BT selling price index in constant currency"
+      }
+    ],
+    "time_period": {
+      "start": "2000",
+      "end": "2015",
+      "granularity": "Yearly"
+    },
+    "units": [
+      "index"
+    ],
+    "data_points": [
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie courante",
+        "category_or_time": "2000",
+        "value": 100,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": "Base year"
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie courante",
+        "category_or_time": "2001",
+        "value": 104.9,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie courante",
+        "category_or_time": "2002",
+        "value": 107.2,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie courante",
+        "category_or_time": "2003",
+        "value": 108.8,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie courante",
+        "category_or_time": "2004",
+        "value": 116.0,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie courante",
+        "category_or_time": "2005",
+        "value": 127.9,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie courante",
+        "category_or_time": "2006",
+        "value": 145.6,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie courante",
+        "category_or_time": "2007",
+        "value": 167.3,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie courante",
+        "category_or_time": "2008",
+        "value": 174.8,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie courante",
+        "category_or_time": "2009",
+        "value": 177.6,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie courante",
+        "category_or_time": "2010",
+        "value": 181.0,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie courante",
+        "category_or_time": "2011",
+        "value": 184.0,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie courante",
+        "category_or_time": "2012",
+        "value": 195.5,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie courante",
+        "category_or_time": "2013",
+        "value": 232.4,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie courante",
+        "category_or_time": "2014",
+        "value": null,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": "No explicit label for 2014 on blue line"
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie courante",
+        "category_or_time": "2015",
+        "value": 239.5,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice général des prix à la consommation familiale",
+        "category_or_time": "2000",
+        "value": 100,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": "Base year"
+      },
+      {
+        "series": "Indice général des prix à la consommation familiale",
+        "category_or_time": "2001",
+        "value": 102.0,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice général des prix à la consommation familiale",
+        "category_or_time": "2002",
+        "value": 104.7,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice général des prix à la consommation familiale",
+        "category_or_time": "2003",
+        "value": 111.5,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice général des prix à la consommation familiale",
+        "category_or_time": "2004",
+        "value": 113.9,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice général des prix à la consommation familiale",
+        "category_or_time": "2005",
+        "value": 118.9,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice général des prix à la consommation familiale",
+        "category_or_time": "2006",
+        "value": 122.6,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice général des prix à la consommation familiale",
+        "category_or_time": "2007",
+        "value": 128.6,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice général des prix à la consommation familiale",
+        "category_or_time": "2008",
+        "value": 131.3,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice général des prix à la consommation familiale",
+        "category_or_time": "2009",
+        "value": 133.1,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice général des prix à la consommation familiale",
+        "category_or_time": "2010",
+        "value": 139.0,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice général des prix à la consommation familiale",
+        "category_or_time": "2011",
+        "value": 143.9,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice général des prix à la consommation familiale",
+        "category_or_time": "2012",
+        "value": 151.9,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice général des prix à la consommation familiale",
+        "category_or_time": "2013",
+        "value": 161.3,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice général des prix à la consommation familiale",
+        "category_or_time": "2014",
+        "value": 170.0,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice général des prix à la consommation familiale",
+        "category_or_time": "2015",
+        "value": 176.0,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie constante",
+        "category_or_time": "2000",
+        "value": 100,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": "Base year"
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie constante",
+        "category_or_time": "2001",
+        "value": 102.8,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie constante",
+        "category_or_time": "2002",
+        "value": 102.4,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie constante",
+        "category_or_time": "2003",
+        "value": 101.1,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie constante",
+        "category_or_time": "2004",
+        "value": 104.1,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie constante",
+        "category_or_time": "2005",
+        "value": 112.4,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie constante",
+        "category_or_time": "2006",
+        "value": 119.1,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie constante",
+        "category_or_time": "2007",
+        "value": 118.7,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie constante",
+        "category_or_time": "2008",
+        "value": 131.3,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie constante",
+        "category_or_time": "2009",
+        "value": 130.1,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie constante",
+        "category_or_time": "2010",
+        "value": 127.8,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie constante",
+        "category_or_time": "2011",
+        "value": 125.7,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie constante",
+        "category_or_time": "2012",
+        "value": 121.2,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie constante",
+        "category_or_time": "2013",
+        "value": 121.2,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie constante",
+        "category_or_time": "2014",
+        "value": 136.7,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Indice du prix de vente moyen BT en monnaie constante",
+        "category_or_time": "2015",
+        "value": 136.0,
+        "unit": "index",
+        "value_kind": "explicit_label",
+        "notes": null
+      }
+    ],
+    "visible_text": [
+      "Indice du prix de vente moyen BT en monnaie courante",
+      "Indice général des prix à la consommation familiale",
+      "Indice du prix de vente moyen BT en monnaie constante",
+      "Années"
+    ],
+    "trends": [
+      "The current currency price index (blue) shows the most aggressive growth, especially after 2005.",
+      "The family consumption index (green) shows a steady, linear increase.",
+      "The constant currency price index (red) is the most stable, with a slight peak around 2009 and a rise towards 2015."
+    ],
+    "key_observations": [
+      "The current currency index reached its peak of 239.5 in 2015.",
+      "The family consumption index reached 176.0 in 2015.",
+      "The constant currency index ended at 136.0 in 2015."
+    ],
+    "comparisons": [
+      "The gap between current currency prices (blue) and constant currency prices (red) widens significantly over time, reflecting the impact of inflation."
+    ],
+    "uncertainties": [
+      "The value for the blue line in 2014 is not explicitly labeled."
+    ],
+    "data_extraction_feasibility": "high",
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "usage": {
+    "prompt_tokens": 1047,
+    "completion_tokens": 3806,
+    "total_tokens": 4853,
+    "cost": 0.00139874,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00139874,
+      "upstream_inference_prompt_cost": 0.0001047,
+      "upstream_inference_completions_cost": 0.00129404
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 47.45,
+  "image_sha256": "1968a4801ee05303d09c577efd819facd2788db806596c9e379f1fae92c462c7"
+}

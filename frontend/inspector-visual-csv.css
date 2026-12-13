@@ -1,0 +1,43 @@
+.teip-single-csv {
+  margin-top: 9px;
+  margin-left: 2px;
+  border: 1px solid #b7daca;
+  background: #e9f6ef;
+  color: #1d7848;
+  padding: 7px 10px;
+  border-radius: 8px;
+  font:
+    600 12px Segoe UI,
+    Arial,
+    sans-serif;
+  cursor: pointer;
+}
+.teip-single-csv:hover {
+  background: #d3efdf;
+}
+.teip-single-csv:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+#teip-visual-csv-toast {
+  position: fixed;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9999;
+  padding: 13px 20px;
+  border-radius: 12px;
+  background: #184c38;
+  color: white;
+  box-shadow: 0 12px 38px #0003;
+  font:
+    600 13px Segoe UI,
+    Arial,
+    sans-serif;
+}
+#teip-visual-csv-toast[data-error="true"] {
+  background: #9d3840;
+}
+#teip-visual-csv-toast[hidden] {
+  display: none;
+}

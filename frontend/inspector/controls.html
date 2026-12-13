@@ -1,0 +1,29 @@
+<link rel="stylesheet" href="/assets/inspector-extract.css" />
+<div id="teip-extract-tools" data-report="__REPORT__">
+  <a class="teip-return" href="/">← Visual library</a
+  ><button type="button" id="teip-extract-all">Extract all CSV</button>
+</div>
+<aside id="teip-extract-panel" hidden>
+  <header>
+    <div>
+      <small>TEIP / EXTRACTION</small>
+      <h3>Extract all visuals</h3>
+    </div>
+    <button type="button" id="teip-panel-close" aria-label="Close">×</button>
+  </header>
+  <div class="teip-running">
+    <span class="teip-spinner"></span
+    ><span id="teip-phase">Preparing extraction…</span>
+  </div>
+  <div class="teip-current" id="teip-current">Waiting for job…</div>
+  <div class="teip-meter"><div id="teip-meter-fill"></div></div>
+  <div class="teip-stats">
+    <strong id="teip-percent">0%</strong
+    ><span id="teip-eta">Estimating time…</span>
+  </div>
+  <div class="teip-count" id="teip-count"></div>
+  <div class="teip-events" id="teip-events" aria-live="polite"></div>
+</aside>
+<script src="/assets/inspector-extract.js" defer></script>
+<link rel="stylesheet" href="/assets/inspector-visual-csv.css" />
+<script src="/assets/inspector-visual-csv.js" defer></script>

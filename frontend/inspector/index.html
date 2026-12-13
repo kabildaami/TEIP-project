@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>TEIP · Report Inspector</title>
+    <link rel="stylesheet" href="/assets/inspector/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="logo">
+          TEIP<span style="color: var(--accent)">.</span
+          ><small>REPORT INSPECTOR</small>
+        </div>
+        <div class="navtitle">ACTIVE REPORT</div>
+        <div class="reportname" id="reportName">Loading…</div>
+        <div class="navtitle">EXTRACTED CONTENT</div>
+        <div class="navbutton active" id="allTab">
+          All selections <span class="count" id="allCount">0</span>
+        </div>
+        <div class="navbutton" id="tablesTab">
+          Tables <span class="count" id="tableCount">0</span>
+        </div>
+        <div class="navbutton" id="figuresTab">
+          Figures <span class="count" id="figureCount">0</span>
+        </div>
+        <div class="navtitle">SAVED ITEMS</div>
+        <div class="entries" id="entries">
+          <div class="muted">Your saved crops will appear here.</div>
+        </div>
+      </aside>
+      <main class="workspace">
+        <div class="toolbar">
+          <div>
+            <div class="toolbar-title">Document workspace</div>
+            <div class="sub" id="reportSubtitle">Preparing report…</div>
+          </div>
+          <div class="controls">
+            <button class="btn" id="browseBtn">Browse</button
+            ><button class="btn" id="tableBtn">▦ &nbsp; Table</button
+            ><button class="btn" id="figureBtn">▥ &nbsp; Figure</button
+            ><button class="btn" id="textBtn">Text</button>
+          </div>
+        </div>
+        <div class="viewer" id="viewer">
+          <div class="paper" id="paper">
+            <img id="pageImage" alt="PDF page" />
+            <div id="overlay" class="overlay inactive"></div>
+            <div id="selection" class="selection" hidden></div>
+          </div>
+        </div>
+        <div class="footer">
+          <button class="btn" id="prevBtn">‹ Previous</button>
+          <div id="pageCount" class="pagecount">Page 1</div>
+          <button class="btn" id="nextBtn">Next ›</button
+          ><span class="muted" id="modeHelp"
+            >Browse or choose a selection tool</span
+          >
+        </div>
+      </main>
+      <aside class="inspector">
+        <div class="section">
+          <div class="sectitle">Selection inspector</div>
+          <div class="pill" id="modeLabel">Browse mode</div>
+          <div class="muted" id="instructions">
+            Choose Table or Figure, then drag on the page to select the exact
+            region to extract.
+          </div>
+          <div id="selectionControls" hidden>
+            <label class="field">Detected preceding title</label
+            ><input
+              class="textinput"
+              id="titleInput"
+              placeholder="Enter / correct title"
+            />
+            <div class="field">Selection preview</div>
+            <div class="preview"><canvas id="cropPreview"></canvas></div>
+            <div class="rotrow">
+              <div class="muted" id="angleLabel">Rotation 0°</div>
+              <div>
+                <button class="btn" id="rotateLeft">↶ 90°</button>
+                <button class="btn" id="rotateRight">↷ 90°</button>
+              </div>
+            </div>
+            <div style="margin-top: 16px">
+              <button class="btn primary" id="parseBtn" style="width: 100%">
+                Parse &amp; save
+              </button>
+            </div>
+            <div class="hint" id="extractionHint">
+              The original selected crop will be preserved.
+            </div>
+          </div>
+          <div id="status"></div>
+        </div>
+        <div class="section">
+          <div class="sectitle">Saved files on this page</div>
+          <div id="pageEntries" class="muted">
+            No selections saved on this page yet.
+          </div>
+        </div>
+        <div class="section">
+          <div class="sectitle">Extracted text</div>
+          <div class="muted">
+            Markdown produced automatically during the text-first pass.
+          </div>
+          <button class="btn" id="toggleText" style="margin: 10px 0">
+            Show page text
+          </button>
+          <div id="pageText" class="texttab" hidden></div>
+        </div>
+      </aside>
+    </div>
+    <div id="savedModal" class="modal-backdrop" aria-hidden="true">
+      <div
+        class="modal-card"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalHeading"
+      >
+        <div class="modal-top">
+          <div>
+            <div id="modalHeading" style="font-size: 17px; font-weight: 700">
+              Saved item
+            </div>
+            <div class="muted" id="modalSubheading"></div>
+          </div>
+          <button class="btn" id="modalClose" aria-label="Close preview">
+            ✕
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="modal-preview">
+            <img id="modalImage" alt="Selected saved crop" />
+          </div>
+          <label class="field" for="modalTitle">File title</label
+          ><input
+            id="modalTitle"
+            class="textinput"
+            maxlength="200"
+            placeholder="Enter title"
+          />
+          <div class="modal-status" id="modalStatus" role="status"></div>
+          <div class="modal-actions">
+            <button class="btn danger" id="modalDelete">
+              Delete selection
+            </button>
+            <div class="modal-aux">
+              <a id="modalDownloadImage" href="#" download>Download PNG ↓</a
+              ><a id="modalDownloadCSV" href="#" download hidden
+                >Download CSV ↓</a
+              ><button class="btn primary" id="modalRename">Save name</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="/assets/inspector/app.js"></script>
+  </body>
+</html>

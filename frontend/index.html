@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>TEIP · Visual library</title>
+    <link rel="stylesheet" href="/assets/style.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <a href="/" class="brand"
+          ><span class="brandlogo">T</span
+          ><span><b>TEIP</b><small>Tunisia Energy Intelligence</small></span></a
+        >
+        <div class="navSection">WORKSPACE</div>
+        <div class="navItem active">
+          <span class="dot"></span> Visual library
+        </div>
+        <div class="navItem muted">Source reports</div>
+        <div class="navSection">DATA SOURCE</div>
+        <div id="reportSidebar"></div>
+        <div class="sideFoot">Source-traceable energy data<br />2005–2025</div>
+      </aside>
+      <main>
+        <header>
+          <div>
+            <div class="eyebrow">TEIP / DATA WORKSPACE</div>
+            <h1>Visual library</h1>
+            <p class="intro">
+              Browse extracted figures and tables, inspect their sources, and
+              turn results into structured datasets.
+            </p>
+          </div>
+          <div class="topActions">
+            <button class="subtle" id="refresh">↻ Refresh</button
+            ><button class="primary" id="newPdf">+ New PDF</button>
+          </div>
+        </header>
+        <div class="filters">
+          <div class="searchWrap">
+            <svg viewBox="0 0 24 24" width="20" height="20">
+              <circle
+                cx="11"
+                cy="11"
+                r="7"
+                stroke="currentColor"
+                stroke-width="1.8"
+                fill="none"
+              />
+              <path
+                d="m16 16 5 5"
+                stroke="currentColor"
+                stroke-width="1.8"
+              /></svg
+            ><input
+              id="search"
+              type="search"
+              placeholder="Search titles, indicators, keywords…"
+              autocomplete="off"
+            />
+          </div>
+          <div class="multiReport" id="multiReport">
+            <button
+              id="reportPicker"
+              class="pickerButton"
+              type="button"
+              aria-expanded="false"
+            >
+              Source reports <span id="selectedNumber">All</span> ▾
+            </button>
+            <div id="reportDropdown" class="pickerDropdown" hidden>
+              <div class="pickerHeader">
+                <b>Select reports</b
+                ><button id="clearReports" type="button">Clear</button>
+              </div>
+              <div id="reportOptions"></div>
+            </div>
+            <div id="reportChips" class="reportChips"></div>
+          </div>
+          <div class="segmented" id="typeFilter">
+            <button data-kind="" class="selected">All visuals</button
+            ><button data-kind="figure">Figures</button
+            ><button data-kind="table">Tables</button>
+          </div>
+        </div>
+        <section class="countLine">
+          <div>
+            <span id="totalCount">—</span> visuals
+            <span class="soft">from your parsed PDF reports</span>
+          </div>
+          <div class="legend">
+            <span><i class="lfig"></i> Figures <b id="figCount">0</b></span
+            ><span><i class="ltab"></i> Tables <b id="tabCount">0</b></span>
+          </div>
+        </section>
+        <div id="content">
+          <div class="placeholder">Loading visual library…</div>
+        </div>
+
+        <footer>
+          TEIP / Data engineering workspace
+          <span>Local FastAPI application</span>
+        </footer>
+      </main>
+    </div>
+    <div class="modalBackdrop" id="previewModal" hidden>
+      <div class="modal preview">
+        <div class="modalHead">
+          <div>
+            <div class="eyebrow" id="previewSource"></div>
+            <h2 id="previewTitle"></h2>
+          </div>
+          <button class="x" data-close="previewModal">×</button>
+        </div>
+        <div class="previewBody">
+          <img id="previewImg" alt="Selected report visual" />
+        </div>
+        <div class="modalActions">
+          <a id="previewDownload" class="subtle linkButton">Download PNG</a
+          ><a id="previewCsv" class="subtle linkButton" hidden></a
+          ><button id="previewExtract" class="primary">Extract CSV</button>
+        </div>
+      </div>
+    </div>
+    <div class="modalBackdrop" id="newModal" hidden>
+      <div class="modal newdialog">
+        <div class="modalHead">
+          <div>
+            <div class="eyebrow">PDF WORKSPACE</div>
+            <h2>New PDF</h2>
+          </div>
+          <button class="x" data-close="newModal">×</button>
+        </div>
+        <div class="tabs">
+          <button class="active" data-tab="existing">Existing report</button
+          ><button data-tab="upload">Upload PDF</button>
+        </div>
+        <div id="existingTab">
+          <p>
+            Choose a PDF from your project's <code>reports/</code> directory.
+          </p>
+          <select id="newReportList"></select
+          ><button id="openInspector" class="primary wide">
+            Prepare & open Inspector →
+          </button>
+        </div>
+        <div id="uploadTab" hidden>
+          <p>
+            Upload a PDF named <code>Rapport_Annuel_steg_YYYY_fr.pdf</code>. It
+            will be saved to your project's reports directory.
+          </p>
+          <input
+            type="file"
+            accept=".pdf,application/pdf"
+            id="uploadInput"
+          /><button id="uploadBtn" class="primary wide">
+            Upload & prepare →
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="modalBackdrop" id="jobModal" hidden>
+      <div class="modal jobDialog">
+        <div class="modalHead">
+          <div>
+            <div class="eyebrow">BACKGROUND TASK</div>
+            <h2 id="jobTitle">Processing</h2>
+          </div>
+          <button class="x" data-close="jobModal">×</button>
+        </div>
+        <div id="pdfParseView" class="pdfParseView" hidden>
+          <div class="pdfPageIcon">
+            <svg viewBox="0 0 48 48" width="32" height="32" fill="none">
+              <path
+                d="M12 5h16l9 9v28H12z"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M28 5v10h9M19 24h11M19 31h11"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+              />
+            </svg>
+          </div>
+          <div class="pdfParseEyebrow">PDF PAGE PROCESSING</div>
+          <div id="pdfPageCount" class="pdfPageCount" aria-live="polite">
+            Opening document…
+          </div>
+          <div class="pdfProgressHead">
+            <span id="pdfPageDetail">Identifying pages</span
+            ><strong id="pdfPercent">0%</strong>
+          </div>
+          <div
+            class="pdfProgressTrack"
+            role="progressbar"
+            aria-label="PDF pages processed"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="0"
+          >
+            <div id="pdfProgressFill"></div>
+          </div>
+          <div class="pdfParseFoot">
+            <span id="pdfPageState">Preparing page extraction</span
+            ><span id="pdfEta">Estimating remaining time…</span>
+          </div>
+        </div>
+        <div id="jobStatus" class="jobStatus">Preparing…</div>
+        <div class="progress"><div id="progressBar"></div></div>
+        <pre id="jobLog">Waiting for task…</pre>
+        <div class="modalActions">
+          <button id="jobOpen" class="primary" hidden>Open Inspector →</button
+          ><button id="jobDone" class="subtle">Close</button>
+        </div>
+      </div>
+    </div>
+    <div id="toast" class="toast" hidden></div>
+    <script src="/assets/api.js"></script>
+    <script src="/assets/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+pymupdf==1.28.2
+fastapi==0.168.0
+uvicorn==0.56.0
+pillow==12.3.0
+pytesseract==0.3.13
+pydantic==2.14.4
+python-multipart==0.0.34
